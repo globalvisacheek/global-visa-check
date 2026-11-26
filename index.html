@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Global Visa Check — find official visa application status checking resources.">
+<title>Global Visa Check</title>
+<style>
+:root{--navy:#102746;--blue:#1767a8;--gold:#e5bd62;--ink:#172b43;--muted:#64748b;--line:#e4eaf1;--bg:#f4f7fb}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#0d213b,#174d78);color:#fff;padding:18px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:12px}.globe{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:23px}
+.brand strong{display:block;font-size:18px;letter-spacing:.5px}.brand small{color:#c9d8e8}
+select,button,input{font:inherit}.lang{background:#fff;color:var(--navy);border:0;border-radius:9px;padding:10px 12px;font-weight:700}
+main{max-width:1000px;margin:38px auto;padding:0 18px}.hero{text-align:center;margin-bottom:26px}.eyebrow{color:#a7791e;font-size:12px;font-weight:800;letter-spacing:2px}.hero h1{font-size:clamp(30px,5vw,48px);margin:10px 0;color:var(--navy)}.hero p{color:var(--muted);max-width:650px;margin:0 auto;line-height:1.6}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,34px);box-shadow:0 12px 35px #17385b12}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.field label{display:block;font-weight:700;font-size:14px;margin:0 0 8px}.field input,.field select{width:100%;padding:14px;border:1px solid #d6e0ea;border-radius:10px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1767a81c}.wide{grid-column:1/-1}.submit{width:100%;border:0;border-radius:11px;padding:15px;background:var(--gold);color:#1c2b3d;font-weight:800;cursor:pointer}.submit:hover{filter:brightness(.96)}
+.note{margin-top:17px;padding:13px 15px;border-radius:10px;background:#fff8e8;color:#765719;font-size:13px;line-height:1.5}.result{display:none;margin-top:18px;padding:16px;border:1px solid #c9dced;background:#f1f8ff;border-radius:11px;line-height:1.55}.result strong{display:block;margin-bottom:5px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}.step{background:#fff;border:1px solid var(--line);padding:18px;border-radius:14px}.num{width:30px;height:30px;border-radius:50%;background:#eaf2fa;color:var(--blue);display:grid;place-items:center;font-weight:800}.step h3{font-size:15px;margin:12px 0 6px}.step p{font-size:13px;color:var(--muted);line-height:1.5;margin:0}
+footer{text-align:center;color:#718096;font-size:12px;padding:30px 15px}
+@media(max-width:650px){.formgrid,.steps{grid-template-columns:1fr}.wide{grid-column:auto}header{padding:14px 16px}.brand strong{font-size:15px}.hero{margin-top:24px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="globe">🌐</div><div><strong>GLOBAL VISA CHECK</strong><small data-en="Worldwide visa status resources" data-bn="বিশ্বব্যাপী ভিসা স্ট্যাটাস তথ্য">Worldwide visa status resources</small></div></div>
+ <select class="lang" id="lang" aria-label="Language"><option value="en">English</option><option value="bn">বাংলা</option></select>
+</header>
+<main>
+ <section class="hero">
+  <div class="eyebrow" data-en="YOUR VISA JOURNEY, MADE CLEARER" data-bn="আপনার ভিসা যাত্রা হোক আরও সহজ">YOUR VISA JOURNEY, MADE CLEARER</div>
+  <h1 data-en="Check Your Visa Status" data-bn="আপনার ভিসার স্ট্যাটাস দেখুন">Check Your Visa Status</h1>
+  <p data-en="Choose the destination country and find the official government channel for checking your visa application. We do not issue visas or decide application outcomes." data-bn="গন্তব্য দেশ নির্বাচন করে আপনার ভিসা আবেদনের অবস্থা জানার সরকারি মাধ্যম খুঁজুন। আমরা ভিসা ইস্যু করি না বা আবেদনের সিদ্ধান্ত দিই না।">Choose the destination country and find the official government channel for checking your visa application. We do not issue visas or decide application outcomes.</p>
+ </section>
+ <section class="panel">
+  <form id="visaForm">
+   <div class="formgrid">
+    <div class="field wide"><label for="country" data-en="Destination country" data-bn="গন্তব্য দেশ">Destination country</label><select id="country" required><option value="" data-en="Select a country" data-bn="দেশ নির্বাচন করুন">Select a country</option></select></div>
+    <div class="field"><label for="ref" data-en="Application reference (optional)" data-bn="আবেদনের রেফারেন্স নম্বর (ঐচ্ছিক)">Application reference (optional)</label><input id="ref" autocomplete="off" placeholder="e.g. ABC123456"></div>
+    <div class="field"><label for="visa" data-en="Visa type" data-bn="ভিসার ধরন">Visa type</label><select id="visa"><option data-en="Select visa type" data-bn="ভিসার ধরন নির্বাচন করুন">Select visa type</option><option>Tourist / পর্যটন</option><option>Business / ব্যবসা</option><option>Student / শিক্ষার্থী</option><option>Work / কর্মসংস্থান</option><option>Transit / ট্রানজিট</option><option>Other / অন্যান্য</option></select></div>
+    <div class="wide"><button class="submit" type="submit" data-en="FIND OFFICIAL STATUS CHECK" data-bn="সরকারি স্ট্যাটাস চেকের মাধ্যম খুঁজুন">FIND OFFICIAL STATUS CHECK</button></div>
+   </div>
+  </form>
+  <div class="note" data-en="Privacy & safety: Do not enter your passport number, password, OTP, or payment details here. This demo does not collect or store application data. Always verify status on the destination country's official government website." data-bn="গোপনীয়তা ও নিরাপত্তা: এখানে পাসপোর্ট নম্বর, পাসওয়ার্ড, OTP বা পেমেন্ট তথ্য দেবেন না। এই ডেমো কোনো আবেদন-তথ্য সংগ্রহ বা সংরক্ষণ করে না। সবসময় গন্তব্য দেশের সরকারি ওয়েবসাইটে স্ট্যাটাস যাচাই করুন।">Privacy & safety: Do not enter your passport number, password, OTP, or payment details here. This demo does not collect or store application data. Always verify status on the destination country's official government website.</div>
+  <div class="result" id="result" role="status" aria-live="polite"></div>
+ </section>
+ <section class="steps">
+  <article class="step"><div class="num">1</div><h3 data-en="Select your destination" data-bn="গন্তব্য দেশ নির্বাচন করুন">Select your destination</h3><p data-en="Choose the country where you applied for a visa." data-bn="যে দেশের ভিসার জন্য আবেদন করেছেন, সেটি বেছে নিন।">Choose the country where you applied for a visa.</p></article>
+  <article class="step"><div class="num">2</div><h3 data-en="Open the official portal" data-bn="সরকারি পোর্টালে যান">Open the official portal</h3><p data-en="Use the embassy or immigration website—not an unofficial agent." data-bn="দূতাবাস বা ইমিগ্রেশন বিভাগের ওয়েবসাইট ব্যবহার করুন—অননুমোদিত এজেন্ট নয়।">Use the embassy or immigration website—not an unofficial agent.</p></article>
+  <article class="step"><div class="num">3</div><h3 data-en="Check securely" data-bn="নিরাপদে যাচাই করুন">Check securely</h3><p data-en="Enter required details only on the verified government website." data-bn="শুধু যাচাইকৃত সরকারি ওয়েবসাইটে প্রয়োজনীয় তথ্য দিন।">Enter required details only on the verified government website.</p></article>
+ </section>
+</main>
+<footer>© 2026 Global Visa Check · Independent information portal · Not affiliated with any government</footer>
+<script>
+const countries = ["Afghanistan","Albania","Algeria","Andorra","Angola","Antigua and Barbuda","Argentina","Armenia","Australia","Austria","Azerbaijan","Bahamas","Bahrain","Bangladesh","Barbados","Belarus","Belgium","Belize","Benin","Bhutan","Bolivia","Bosnia and Herzegovina","Botswana","Brazil","Brunei","Bulgaria","Burkina Faso","Burundi","Cambodia","Cameroon","Canada","Cape Verde","Central African Republic","Chad","Chile","China","Colombia","Comoros","Costa Rica","Croatia","Cuba","Cyprus","Czechia","Denmark","Djibouti","Dominica","Dominican Republic","Ecuador","Egypt","El Salvador","Equatorial Guinea","Eritrea","Estonia","Eswatini","Ethiopia","Fiji","Finland","France","Gabon","Gambia","Georgia","Germany","Ghana","Greece","Grenada","Guatemala","Guinea","Guinea-Bissau","Guyana","Haiti","Honduras","Hungary","Iceland","India","Indonesia","Iran","Iraq","Ireland","Israel","Italy","Jamaica","Japan","Jordan","Kazakhstan","Kenya","Kiribati","Kosovo","Kuwait","Kyrgyzstan","Laos","Latvia","Lebanon","Lesotho","Liberia","Libya","Liechtenstein","Lithuania","Luxembourg","Madagascar","Malawi","Malaysia","Maldives","Mali","Malta","Marshall Islands","Mauritania","Mauritius","Mexico","Micronesia","Moldova","Monaco","Mongolia","Montenegro","Morocco","Mozambique","Myanmar","Namibia","Nauru","Nepal","Netherlands","New Zealand","Nicaragua","Niger","Nigeria","North Korea","North Macedonia","Norway","Oman","Pakistan","Palau","Palestine","Panama","Papua New Guinea","Paraguay","Peru","Philippines","Poland","Portugal","Qatar","Romania","Russia","Rwanda","Saint Kitts and Nevis","Saint Lucia","Saint Vincent and the Grenadines","Samoa","San Marino","Sao Tome and Principe","Saudi Arabia","Senegal","Serbia","Seychelles","Sierra Leone","Singapore","Slovakia","Slovenia","Solomon Islands","Somalia","South Africa","South Korea","South Sudan","Spain","Sri Lanka","Sudan","Suriname","Sweden","Switzerland","Syria","Taiwan","Tajikistan","Tanzania","Thailand","Timor-Leste","Togo","Tonga","Trinidad and Tobago","Tunisia","Turkey","Turkmenistan","Tuvalu","Uganda","Ukraine","United Arab Emirates","United Kingdom","United States","Uruguay","Uzbekistan","Vanuatu","Vatican City","Venezuela","Vietnam","Yemen","Zambia","Zimbabwe"];
+const country=document.getElementById('country');
+countries.sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;country.appendChild(o)});
+const lang=document.getElementById('lang');
+function setLang(v){document.documentElement.lang=v;document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[v]});}
+lang.addEventListener('change',e=>setLang(e.target.value));
+document.getElementById('visaForm').addEventListener('submit',e=>{e.preventDefault();const c=country.value;const box=document.getElementById('result');const bn=lang.value==='bn';box.style.display='block';box.innerHTML='<strong>'+(bn?'সরকারি পোর্টাল সংযোগ এখনো প্রস্তুত নয়':'Official portal connection is not configured yet')+'</strong>'+(bn?' '+c+'-এর সরকারি ভিসা স্ট্যাটাস সিস্টেমের যাচাইকৃত লিংক যুক্ত করার পর এখানে আপনাকে পাঠানো হবে। আপাতত সংশ্লিষ্ট দেশের দূতাবাস বা ইমিগ্রেশন বিভাগের সরকারি ওয়েবসাইট ব্যবহার করুন।':' A verified government visa-status link for '+c+' must be added before this site can direct you there. For now, use that country’s official embassy or immigration website.');});
+</script>
+</body></html>
